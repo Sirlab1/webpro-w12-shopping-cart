@@ -150,3 +150,64 @@ h2 { font-size: 1.35rem; font-weight: 600; margin-bottom: 1rem; }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
 }
+
+/* ---------- Week 12_1: tabs and demos ---------- */
+[hidden] { display: none !important; }
+
+.w12 { --danger: #b3261e; max-width: 1180px; margin: 0 auto; padding: 1.25rem 1.25rem 0; }
+.w12-nav ul { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.w12-tab {
+  padding: 0.5rem 0.95rem;
+  border: 1.5px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink);
+  font-weight: 600;
+}
+.w12-tab[aria-current="page"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+.w12-tab:not([aria-current="page"]):hover { border-color: var(--ink); }
+
+.w12-demo {
+  max-width: 40rem;
+  margin: 1.5rem auto 3rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 1.5rem;
+}
+.w12-demo h1 { font-size: 1.6rem; font-weight: 700; letter-spacing: -0.02em; line-height: 1.15; }
+.w12-concept { margin: 0.4rem 0 1.25rem; color: var(--muted); }
+
+.w12-big { font-size: 3.25rem; font-weight: 700; letter-spacing: -0.03em; line-height: 1.1; margin-bottom: 0.75rem; }
+.w12-note { margin-top: 0.9rem; color: var(--muted); font-size: 0.95rem; }
+.w12-row { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.w12-mt { margin-top: 0.75rem; }
+
+.w12-field { display: flex; flex-direction: column; gap: 0.3rem; margin-bottom: 0.9rem; }
+.w12-field label { font-weight: 600; font-size: 0.95rem; }
+.w12-field input,
+.w12-field textarea {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 1.5px solid #5b6776;
+  border-radius: 8px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+}
+.w12-inline { display: flex; gap: 0.5rem; align-items: flex-end; }
+.w12-inline .w12-field { flex: 1; margin-bottom: 0; }
+
+.w12-state { margin-top: 1.1rem; padding: 0.9rem 1rem; background: var(--bg); border-radius: 10px; font-size: 0.9rem; overflow-x: auto; }
+.w12-state pre { margin: 0; }
+
+.w12-list { margin-top: 0.9rem; display: grid; gap: 0.4rem; }
+.w12-list li { display: flex; align-items: center; gap: 0.6rem; padding: 0.5rem 0.7rem; border: 1px solid var(--line); border-radius: 8px; }
+.w12-list li label.done { text-decoration: line-through; color: var(--muted); }
+.w12-list li .btn { margin-left: auto; padding: 0.3rem 0.7rem; }
+
+.w12-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.5rem; }
+.w12-chips li { padding: 0.25rem 0.75rem; border-radius: 999px; background: #e8f0ff; color: var(--accent-dark); font-weight: 600; font-size: 0.92rem; }
+
+.w12 .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.w12 .btn:disabled:hover { background: transparent; color: var(--ink); }
